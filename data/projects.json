@@ -1,0 +1,47 @@
+[
+    {
+        "title": "Smart RC Car With Hand Gesture Control",
+        "year": "2026",
+        "partner": "classmate",
+        "role": "Programmer",
+        "description": "Make a smart RC car that can be controlled using hand gestures, with library mediapipe and raspberry pi 4b for real-time response.",
+        "image": "images/STP.jpeg",
+        "link": "https://example.com/solar-water"
+    },
+    {
+        "title": "Security System in House With RFID and Flare Sensor",
+        "year": "2026",
+        "partner": "classmate",
+        "role": "Lead Programmer",
+        "description": " Developed a prototipe about smart security system in house with RFID and flare sensor, using Raspberry pi pico and python programming language.",
+        "image": "images/STT.jpeg",
+        "link": "https://example.com/assembly-optimization"
+    },
+	{
+        "title": "Water Level Control System",
+        "year": "2026",
+        "partner": "Classmate",
+        "role": "Lead Project",
+        "description": " Made a water level control with lidar sensor for detecting water level in the tank, and using arduino nano to control the pump.",
+        "image": "images/SKD.png",
+        "link": "https://example.com/solar-water"
+    },
+	{
+        "title": "Monitoring System PH & Turbidity Value",
+        "year": "2026",
+        "partner": "Classmate",
+        "role": "Lead Engineer",
+        "description": "Developed a system for monitoring pH and turbidity values in water using sensors PH and turbidity and firebase database and web to show the data in real-time,using esp32 for communication.",
+        "image": "images/instrumentasi2.png",
+        "link": "https://example.com/solar-water"
+    },
+	{
+        "title": "Robot Naik Tangga",
+        "year": "2024",
+        "partner": "Classmate",
+        "role": "Lead Project",
+        "description": "Make robot upstairs using esp32 with voice for the command",
+        "image": "images/RN.png",
+        "link": "https://example.com/solar-water"
+	}
+]

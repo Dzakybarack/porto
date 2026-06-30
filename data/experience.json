@@ -1,0 +1,24 @@
+[
+    {
+        "company": "Politechnic Robotic Evolution",
+		"logo":"images/polirevo.jpg",
+        "position": "Leader of Programming Division in KRTMI Department",
+        "year": "2024 - Present",
+        "description": "As the head of the programming division, I am actively involved in the development of robots and am responsible for ensuring that the robots we develop are ready for competition."  
+    },
+	{
+        "company": "Polytechnic Computer Club",
+		"logo":"images/pcc.png",
+        "position": "Member",
+        "year": "2023 - 2024",
+        "description": "As a member of the polytechnic computer club, I actively participate in seminars related to web development, software engineering, and cybersecurity."
+    },
+    {
+        "company": "Electro Expo",
+		"logo":"images/expo.png",
+        "position": "Finalis Robotics Line Follower Competition",
+        "year": "2025",
+        "description": "As one of the finalists in the line-following robot competition and having won second place in that competition."
+    }
+	
+]

@@ -1,0 +1,42 @@
+{
+    "name": "Dzaky Abdurrahman Mubarok - Student of Electronic Engineering",
+    "description": "Passionate Electronics Engineering undergraduate with a strong interest in Smart Automation, Internet of Things (IoT), Robotics, Embedded Systems, and Intelligent Control Systems. Experienced in designing and developing hardware-software integrated solutions using Raspberry Pi, ESP32, Arduino, PLC, and various sensors for real-world engineering applications. Skilled in programming with C/C++, Python, and MicroPython for embedded system development, with additional experience in system integration and basic web technologies. Possesses strong analytical thinking, problem-solving abilities, and a detail-oriented approach to engineering design. Enthusiastic about developing innovative automation solutions and continuously expanding knowledge in robotics, AI-powered systems, and industrial automation.",
+    "profileImage": "images/dzaky1.png",
+    "email": "dzaky.43423307@polines.ac.id",
+    "phone": "+62 (823) 1480-6650",
+    "socialMedia": [
+        {
+            "platform": "LinkedIn",
+            "url": "https://www.linkedin.com/in/dzakyabdurrahmanmubarok/"
+        },
+        {
+            "platform": "GitHub",
+            "url": "https://github.com/Dzakybarack"
+        },
+        {
+            "platform": "Instagram",
+            "url": "https://instagram.com/dzakybarack"
+        },
+        {
+            "platform": "X",
+            "url": "https://x.com/dntlukmi"
+        }
+    ],
+    "cv": {
+			"text": "Download CV",
+			"file": "docs/cv.pdf",
+			"icon": "fas fa-file-pdf"
+	},
+    "skills": [
+        {"name": "PCB Design", "icon": "fas fa-microchip", "level": 70},
+        {"name": "Embedded System", "icon": "fas fa-microchip", "level": 75},
+        {"name": "Robotics", "icon": "fas fa-robot", "level": 80},
+        {"name": "PLC Programming", "icon": "fas fa-cogs", "level": 70},
+        {"name": "Python Programming", "icon": "fab fa-python", "level":75},
+        {"name": "C/C++ Programming", "icon": "fas fa-code", "level":80},
+        {"name": "Internet of Things", "icon": "fas fa-wifi", "level": 75},
+	    {"name": "Project Management", "icon": "fas fa-list-check", "level": 85},
+	    {"name": "Academic Writing", "icon": "fas fa-pen", "level": 80},
+	    {"name": "Foreign Languages", "icon": "fas fa-language", "level": 75}
+    ]
+}

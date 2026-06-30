@@ -1,0 +1,16 @@
+[
+    {
+        "university": "Senior High School 3 Tegal City",
+		"logo": "images/smaga.jpg",
+        "major": "Science",
+        "year": "2020 - 2023",
+        "description": "Graduated from SMA Negeri 3 Kota Tegal, Science Program, ranking 3rd among graduating students. Developed strong analytical thinking and scientific reasoning through intensive studies in chemistry, mathematics, and physics, providing a solid foundation for pursuing Electronics Engineering"
+    },
+    {
+        "university": "Politechnic of Negeri Semarang",
+		"logo": "images/polines-logo.png",
+        "major": "Bachelor of Engineering in Electrical Engineering",
+        "year": "2023 - Present",
+        "description": "Focusing on Embedded Systems, Internet of Things (IoT), Smart Automation, Robotics, and Control Systems; Experienced in developing real-world engineering projects using Raspberry Pi, ESP32, Arduino, PLC, RFID, computer vision, and industrial sensors"
+    }
+]
